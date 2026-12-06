@@ -1,0 +1,362 @@
+{
+  "semester": [
+    [
+      "Flight foundations",
+      "Meet the aircraft and flight crew",
+      "Compare a trainer, a camera drone and a bare frame. Label the major systems, walk the marked flight area and role-play clear launch, stop and landing calls with controllers off.",
+      "Aircraft systems sketch and a crew simulation in which every student calls a stop."
+    ],
+    [
+      "Flight foundations",
+      "Airspace, weather and go/no-go",
+      "Use an instructor-selected map and weather report to plan a hypothetical school flight. Identify boundaries, other air users, privacy concerns and two reasons to call it off; rehearse a lost-link scenario on the ground.",
+      "One-page mission card with a defensible go/no-go decision and an alternate lab activity."
+    ],
+    [
+      "Flight foundations",
+      "Controls and flight physics",
+      "Model lift, thrust, drag and weight. Use a simulator to connect throttle, yaw, pitch and roll to motion, then practice takeoff, tail-in hover and controlled landing. Offer a floor grid and standard controller profile.",
+      "Simulator log and short explanation of the control input used to correct drift."
+    ],
+    [
+      "Flight foundations",
+      "First supervised indoor flight",
+      "At a screened or separated station, rotate pilot, observer and recorder with a guarded trainer. Practice arm/disarm, takeoff, hover and landing on a marked pad, one aircraft at a time per zone.",
+      "Individual flight gate: Preflight and clean crew calls, hover in the box and land or stop on cue. Use a coached reattempt as needed."
+    ],
+    [
+      "Flight foundations",
+      "Precision and orientation",
+      "Fly a slow box pattern with guarded trainers. Start tail-in with a large grid; extend with a smaller target or a heading change. Explain why controls feel different when the nose points toward you.",
+      "Two logged attempts with a measurable improvement target and safe recovery on cue."
+    ],
+    [
+      "Build and troubleshoot",
+      "Low-voltage power and signals",
+      "Follow the power and signal paths on a block diagram. Use a current-limited low-voltage training circuit to measure DC voltage and check de-energized continuity. Relate circuit protection to residential electronics.",
+      "Labeled power and signal diagram, safe meter setup and two measured readings with units."
+    ],
+    [
+      "Build and troubleshoot",
+      "Build a repairable trainer",
+      "Match a guarded micro airframe, compatible motor and controller modules, battery connectors and fasteners using the instructor's kit guide. Build in teams and record component IDs and inspection steps.",
+      "Team build log plus individual explanation of one component and its connector or orientation."
+    ],
+    [
+      "Build and troubleshoot",
+      "Bench inspection and safe diagnosis",
+      "With propellers removed and the battery disconnected for mechanical checks, inspect fasteners, wiring and connector polarity. Diagnose one instructor-planted fault using a known-good comparison. Teacher clears the aircraft before any power or flight test.",
+      "Fault report: symptom, test, result, repair or quarantine, and teacher signoff."
+    ],
+    [
+      "Build and troubleshoot",
+      "Build acceptance and controlled hover",
+      "Teams recheck the aircraft, move to the indoor flight zone and demonstrate a short hover after instructor clearance. On a no-fly day, run the simulator and complete a bench acceptance review.",
+      "Acceptance sheet and a brief explanation of what the first hover confirmed or left unresolved."
+    ],
+    [
+      "Camera and fieldwork",
+      "Camera basics on the ground",
+      "Compare exposure, focus, framing and motion blur with a handheld or stationary camera. Recreate a deliberately weak shot and improve it using one controlled change.",
+      "Two labeled frames and an explanation of the setting or framing change."
+    ],
+    [
+      "Camera and fieldwork",
+      "Tell a story in three frames",
+      "Storyboard a wide establishing image, a relationship shot and a detail. Use an instructor-approved subject, keep bystanders out of frame and rehearse shot decisions with a ground stand-in.",
+      "Three-frame storyboard, shot list and classmate critique."
+    ],
+    [
+      "Camera and fieldwork",
+      "Outdoor mission rehearsal",
+      "Lay out launch, pilot and spectator boundaries. Read local field conditions, practice commands and walk the flight pattern. If the site is cleared, the instructor demonstrates the camera aircraft; otherwise use simulator and sample imagery.",
+      "Completed crew brief, flight boundary sketch and individual role check."
+    ],
+    [
+      "Camera and fieldwork",
+      "Supervised camera flight",
+      "At the approved field and only after teacher clearance, fly or participate in a short stationary or straight-line camera mission with a small crew. Switch to prior approved footage and indoor handling practice if the field is closed.",
+      "Field log, selected shot and explanation of how the crew respected its boundary."
+    ],
+    [
+      "Camera and fieldwork",
+      "Edit and critique",
+      "Select, crop and sequence images. Try a neutral color correction and compare it to the original. Check the finished export for identifying people, locations or unwanted metadata before any sharing.",
+      "Private working portfolio with a before/after edit and specific peer feedback."
+    ],
+    [
+      "Capstone",
+      "Plan an aerial photo story",
+      "Propose a safe, useful school subject such as geometry in a marked practice field. Make a shot list, assign roles, write a weather backup and set one photo quality goal and one flight quality goal.",
+      "Instructor-reviewed capstone plan and individual role responsibilities."
+    ],
+    [
+      "Capstone",
+      "Capture or build the alternate",
+      "Run the approved mission, capturing a sequence from the plan. If outdoor flight is unavailable, use approved archive images or capture ground-level substitutes and explain the different perspective.",
+      "Crew log, contact sheet and a brief account of what changed from the plan."
+    ],
+    [
+      "Capstone",
+      "Revise from feedback",
+      "Compare raw images to the rubric, reshoot only with instructor clearance, otherwise revise crop, order or captions. Add a labeled diagram of the aircraft used and cite any supplied media.",
+      "Draft photo story plus evidence of a revision tied to peer or teacher feedback."
+    ],
+    [
+      "Capstone",
+      "Present and demonstrate",
+      "Present a three-to-five-image story, flight plan and build or maintenance evidence. Each student explains one decision and completes a short skills check in the simulator or approved flight zone.",
+      "Final portfolio, individual safety or flight demonstration and reflection naming one next improvement."
+    ]
+  ],
+  "year": [
+    [
+      "Quarter 1 · Flight foundations",
+      "Meet the aircraft and crew",
+      "Compare a trainer, camera drone and bare frame. Label major subsystems and walk the flight zone. Rehearse stop, launch and landing calls with the controllers off.",
+      "System sketch and individual practice calling a stop."
+    ],
+    [
+      "Quarter 1 · Flight foundations",
+      "Safety and operating boundaries",
+      "Practice carrying, inspecting and securing training aircraft. Mark launch, pilot, spectator and retrieval areas and rehearse crew handoff and battery incident response.",
+      "Draw the zone from memory and pass a crew briefing drill."
+    ],
+    [
+      "Quarter 1 · Flight foundations",
+      "Airspace and planning",
+      "Use an instructor-selected map, site notes and weather report for a paper mission. Distinguish airspace permission, site permission and the crew's decision to fly.",
+      "Case worksheet and a source-listed, one-page go/no-go brief."
+    ],
+    [
+      "Quarter 1 · Flight foundations",
+      "Forces and attitude",
+      "Model lift, thrust, drag and weight. Predict the movement caused by pitch, roll, yaw and throttle, then verify in a simulator.",
+      "Annotated forces sketch and simulator record of three predictions."
+    ],
+    [
+      "Quarter 1 · Flight foundations",
+      "Simulator and crew rotation",
+      "Rotate simulation pilot, observer and recorder. Practice taking off, holding position and landing. Use fixed-rate controls or a visual grid for support; extend with heading changes.",
+      "Repeatable simulator attempt and safe abort on cue."
+    ],
+    [
+      "Quarter 1 · Flight foundations",
+      "First indoor flight",
+      "Fly a guarded trainer in an approved marked zone under direct supervision. Practice taking off, controlling the hover and landing on a marked pad.",
+      "Individual safety and hover gate with a coached reattempt where needed."
+    ],
+    [
+      "Quarter 1 · Flight foundations",
+      "Heading and precision",
+      "Compare tail-in and side-in controls. Fly a large box before tightening the target area. Rehearse safe landing or disarm when the planned pattern breaks down.",
+      "Two logged runs with a chosen improvement measure and recovery explanation."
+    ],
+    [
+      "Quarter 1 · Flight foundations",
+      "Batteries, checklists and maintenance",
+      "Read battery labels and log charge or service status. Rehearse inspection and quarantine decisions with sample labels and photos. Teacher manages actual charging and damaged packs under district procedures.",
+      "Preflight and postflight checklist plus a battery log entry with a clear service decision."
+    ],
+    [
+      "Quarter 1 · Flight foundations",
+      "Indoor skills check",
+      "Plan and fly a short indoor pattern or demonstrate on the simulator as assigned. Review crew calls and photograph the field layout without students in frame.",
+      "Individual practical and one specific goal for the next quarter."
+    ],
+    [
+      "Quarter 2 · Engineering",
+      "Electricity in a drone",
+      "Trace power and signal paths. Measure voltage on a current-limited, low-voltage training circuit and check continuity with the circuit de-energized. Connect the concepts to polarity and circuit protection in residential electronics.",
+      "Annotated power diagram and individual meter demonstration."
+    ],
+    [
+      "Quarter 2 · Engineering",
+      "Motors, propellers and thrust",
+      "Compare matching spare motors, propellers and guards with power disconnected. Use classroom data or a teacher-operated protected demo to compare thrust and explain why motor and propeller direction matter.",
+      "Predict movement from a labeled motor layout and support the prediction with data."
+    ],
+    [
+      "Quarter 2 · Engineering",
+      "Sensors and feedback",
+      "Model how a gyro and accelerometer inform stabilization. Compare recorded traces under two conditions and role-play a feedback loop with a student acting as the controller.",
+      "Feedback diagram and a trace annotation that distinguishes sensor data from a control output."
+    ],
+    [
+      "Quarter 2 · Engineering",
+      "Frame, load and repairability",
+      "Compare frames for protection, part access and balance. Use nonflight mockups with a fixed load to measure center of mass and explain trade-offs.",
+      "Hand sketch with labeled mounting locations and a reasoned choice for the trainer frame."
+    ],
+    [
+      "Quarter 2 · Engineering",
+      "Plan the micro build",
+      "Match approved, compatible modules to the classroom kit guide. Organize a parts tray, document connectors and build sequence, then peer-review before assembly.",
+      "Parts checklist, system drawing and teammate check."
+    ],
+    [
+      "Quarter 2 · Engineering",
+      "Assemble the guarded trainer",
+      "Build a guarded micro trainer in teams, following the kit guide. Document fasteners, wire routing and connector orientation. Swap a modular component as a service exercise.",
+      "Build log and photos of the aircraft with labels, plus individual component explanation."
+    ],
+    [
+      "Quarter 2 · Engineering",
+      "Bench test and fault isolation",
+      "Teacher supervises propeller-off checks after mechanical inspection. Diagnose an instructor-planted connector, configuration or sensor fault by changing one variable at a time.",
+      "Fault ticket with symptom, safe test, result and service decision."
+    ],
+    [
+      "Quarter 2 · Engineering",
+      "Acceptance flight",
+      "Obtain instructor clearance after bench inspection. Demonstrate a guarded takeoff, brief hover and landing in the indoor zone. Log observations and ground unresolved aircraft.",
+      "Acceptance checklist with explicit pass, retest or quarantine disposition."
+    ],
+    [
+      "Quarter 2 · Engineering",
+      "Engineering review",
+      "Compare initial and post-repair behavior. Explain which change fixed the problem and how the crew knows. Document a concise service procedure for the next class.",
+      "Team design review and individual explanation of a safety, power or sensor system."
+    ],
+    [
+      "Quarter 3 · Aerial photography",
+      "Exposure, focus and camera motion",
+      "Use ground cameras or sample footage to compare exposure, focus and motion blur. Keep the subject fixed while changing one setting or one source of movement.",
+      "Annotated paired images and a recommendation for slow flight or a stationary frame."
+    ],
+    [
+      "Quarter 3 · Aerial photography",
+      "Composition and viewpoint",
+      "Frame repeating lines, symmetry and scale from a set of ground and previously approved aerial views. Compare what each viewpoint reveals about the same place.",
+      "Four-image contact sheet and one revised composition from critique."
+    ],
+    [
+      "Quarter 3 · Aerial photography",
+      "Shot planning and permissions",
+      "Storyboard a short sequence: wide, relationship and detail. Review people, location privacy and sharing expectations before shooting. Practice the shot order at ground level.",
+      "Approved shot list, framing notes and backup subjects."
+    ],
+    [
+      "Quarter 3 · Aerial photography",
+      "Field conditions and emergency rehearsal",
+      "Set up the approved field layout, read local weather and rehearse landing for a bystander entering the zone, a low battery or an interruption. Instructor chooses the appropriate aircraft response and explains why.",
+      "Crew briefing, field drawing and scenario-based individual response."
+    ],
+    [
+      "Quarter 3 · Aerial photography",
+      "First supervised outdoor camera mission",
+      "At an approved site after instructor clearance, crews support a short photo mission: stationary framing from within the flight area, then land. Use an indoor skills session and approved footage if weather closes the site.",
+      "Flight or alternate log, two frames with different composition and a clear stop decision."
+    ],
+    [
+      "Quarter 3 · Aerial photography",
+      "Repeatable camera capture",
+      "Repeat a short field route with the same boundaries and compare two frames taken at different times or angles. Keep aircraft movement simple; use previously approved images if conditions close the field.",
+      "Paired images tied to a shot intention, plus comparison of field or capture conditions."
+    ],
+    [
+      "Quarter 3 · Aerial photography",
+      "Edit, caption and export",
+      "Compare crop, color and exposure choices. Write factual captions and accessible image descriptions. Review identifying details and location metadata before exporting to a district-approved space.",
+      "Original, edited and final exports with a written privacy and rights check."
+    ],
+    [
+      "Quarter 3 · Aerial photography",
+      "Photo mission for a school audience",
+      "Select a non-sensitive campus subject and prepare a short photo sequence. Assign rotating field and editorial roles. Submit every mission to the instructor before fieldwork.",
+      "Mission brief, role log and photo sequence rough cut."
+    ],
+    [
+      "Quarter 3 · Aerial photography",
+      "Gallery critique and revision",
+      "Show approved images in class. Peers identify which photograph tells the story and which could improve. Students revise order, crop or captions and document the change.",
+      "Private gallery submission and one specific change tied to critique."
+    ],
+    [
+      "Quarter 4 · Applied capstone",
+      "Compare civilian uses",
+      "Compare conservation observation, roof inspection from a safe approved distance and photography using provided examples. Identify the safest image or data collection plan for each objective.",
+      "Decision table with crew needs, limitations and an alternate method for each case."
+    ],
+    [
+      "Quarter 4 · Applied capstone",
+      "Plan and analyze a repeatable mission",
+      "Use a marked indoor grid or approved outdoor site to compare repeatable camera positions and record measurements from existing imagery. Explain uncertainty and limitations.",
+      "Annotated grid, two repeat measurements and a short uncertainty note."
+    ],
+    [
+      "Quarter 4 · Applied capstone",
+      "Failure response and service review",
+      "Diagnose one new instructor-planted trainer fault and practice a scenario requiring an early landing or canceled flight. Assign and explain handoff responsibilities.",
+      "Correct fault isolation steps and an individually defended go/no-go decision."
+    ],
+    [
+      "Quarter 4 · Applied capstone",
+      "Capstone proposal",
+      "Pitch a school-appropriate photo story, engineering question or visual inspection simulation. Every option includes an aircraft systems explanation and a short photo sequence. Submit a field plan and grounded backup.",
+      "Approved proposal, safety plan and rubric-aligned milestones."
+    ],
+    [
+      "Quarter 4 · Applied capstone",
+      "Prototype the mission",
+      "Test one frame, one procedure and one team handoff in a controlled setting. Use instructor feedback to refine the planned route, timing or image choices.",
+      "Prototype evidence, updated checklist and individual preparation notes."
+    ],
+    [
+      "Quarter 4 · Applied capstone",
+      "Capture and document",
+      "Run the approved mission only after the instructor confirms conditions and crew readiness. Record all departures from the plan. Activate the simulator, ground photo or supplied-footage backup when needed.",
+      "Flight or alternate log, contact sheet and team decision record."
+    ],
+    [
+      "Quarter 4 · Applied capstone",
+      "Analyze, revise and curate",
+      "Compare outcomes with the proposal. Revise image order, engineering explanation or captions from feedback. Prepare editable source files and clean presentation exports.",
+      "Draft portfolio, individual contribution record and one documented revision."
+    ],
+    [
+      "Quarter 4 · Applied capstone",
+      "Rehearse and demonstrate proficiency",
+      "Rehearse the presentation and respond to a peer safety scenario. Demonstrate individual crew communication, checklist use and a simulator or supervised flight task.",
+      "Individual proficiency check and graded feedback before final presentation."
+    ],
+    [
+      "Quarter 4 · Applied capstone",
+      "Showcase and hand off",
+      "Present the photo story and engineering evidence to an invited school audience as approved. Teams return equipment, close maintenance logs and suggest one improvement for the next cohort.",
+      "Completed team capstone, individual oral defense and flight or simulator portfolio."
+    ]
+  ],
+  "launch": [
+    [
+      "Day 1",
+      "Take the aircraft apart on paper",
+      "Open with two photo viewpoints of the same subject. Compare an unpowered trainer and a camera aircraft; label the frame, propulsion, controller, battery, sensors and camera. Pass around only inactive parts.",
+      "Exit ticket: trace the power path and name one thing a pilot still has to decide."
+    ],
+    [
+      "Day 2",
+      "Set up the field and crew",
+      "Tape out a mock flight zone. Have everyone rotate pilot, observer and recorder in a no-power rehearsal, including a spectator breach that triggers a stop.",
+      "Students point to the boundaries and independently make and acknowledge a stop call."
+    ],
+    [
+      "Day 3",
+      "Connect controls to motion",
+      "Use a paper or tabletop quadcopter model to predict how roll, pitch, yaw and throttle move it. Use a simulator with short practice blocks and swap roles.",
+      "Log one corrected drift and name the control used to correct it."
+    ],
+    [
+      "Day 4",
+      "Make a real no-go decision",
+      "Give teams a map, field photo and weather snapshot. Have them pick an alternate activity if the conditions fail, then brief the room. Rehearse preflight on a trainer with power disconnected.",
+      "Turn in a go/no-go card with two cited observations, an abort cue and an alternate activity."
+    ],
+    [
+      "Day 5",
+      "Demonstrate what safe looks like",
+      "Teacher demonstrates a guarded indoor takeoff, hover and landing after checking the zone or runs the demonstration in a simulator if the space is unavailable. Students run a pilot-observer brief and repeat the pattern in the simulator.",
+      "Teacher records individual readiness for later supervised indoor flight and assigns practice where needed."
+    ]
+  ]
+}

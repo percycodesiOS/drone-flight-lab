@@ -1,0 +1,142 @@
+[
+  {
+    "id": "go-no-go",
+    "title": "Would you launch?",
+    "level": "Safety and flight judgment",
+    "duration": "48 minutes",
+    "target": "I can make a defensible flight decision, cite specific evidence, and call an abort clearly.",
+    "setup": "Prepare the scenario below, an unpowered controller, and a projected FAA airspace example. Set an indoor model of a flight box using painter’s tape. Aircraft stay disarmed for this lesson.",
+    "materials": "Scenario card, go/no-go sheet, pencil, display or printed map, unpowered controller and floor tape.",
+    "agenda": [
+      [
+        "0–5",
+        "Bell ringer",
+        "Show a clear-looking school field. Ask students what they still need to know before takeoff."
+      ],
+      [
+        "5–14",
+        "Model",
+        "Think aloud through airspace, site permission, people, aircraft and weather. Model a stop call and a clear handoff: “I have control.” “You have control.”"
+      ],
+      [
+        "14–27",
+        "Crew decision",
+        "Crews annotate the scenario below. Each learner independently records a decision and two reasons before the group compares answers."
+      ],
+      [
+        "27–39",
+        "Tabletop drill",
+        "One learner calls STOP when the teacher announces a person at the boundary. Simulate handoff, safe landing and the reset brief."
+      ],
+      [
+        "39–48",
+        "Check and reteach",
+        "Collect the go/no-go card. Rehearse any missed critical step and reassess with the revised scenario."
+      ]
+    ],
+    "scenario": "Practice case. The principal approved Field A for class use. The airspace source says controlled airspace, and there is no FAA authorization. The training aircraft’s class wind cap is 12 mph gusts. Observed gusts are 16 mph. An after-school team is entering the south edge. The battery is charged.",
+    "prompts": [
+      "Record GO or NO-GO and circle the evidence that changes your decision.",
+      "Write three conditions that must change before the crew can rebrief.",
+      "Write the exact words you would use to stop the flight if someone enters the flight area."
+    ],
+    "key": "NO-GO. Obtain required FAA authorization, wait for conditions below the class wind limit, and clear the flight area or change the plan. District permission and battery charge cannot resolve those hazards. Any one unresolved critical item stops the launch.",
+    "access": "Provide a large-print scenario, pictogram risk cards and a spoken or written response option. Extension: give the crew FAA authorization but leave one hazard unresolved and have them revise their decision.",
+    "evidence": "Correct decision, two valid reasons and a direct stop call. All critical safety items must be demonstrated before progression."
+  },
+  {
+    "id": "bench-lab",
+    "title": "Build it. Find the fault.",
+    "level": "Systems and residential electronics",
+    "duration": "Two 48-minute periods",
+    "target": "I can map power and signal paths, assemble or reassemble a guarded trainer, and use a controlled test to verify a repair.",
+    "setup": "Use one approved, repairable guarded micro platform throughout. Inventory parts and confirm exact revision and compatibility. Seed a loose plug on a de-energized trainer or use a disconnected trainer board. Use the manufacturer’s setup and test instructions.",
+    "materials": "Guarded trainer frame, matched motor set and props, flight controller, battery, controller, manual, eye protection, labels, screwdrivers and teacher-approved test equipment. Use a low-voltage trainer circuit for any live voltage demo.",
+    "agenda": [
+      [
+        "Day 1 · 0–8",
+        "Hook",
+        "Show a working trainer and a de-energized trainer with one disconnected motor plug. Ask which system could produce the difference."
+      ],
+      [
+        "Day 1 · 8–23",
+        "Model",
+        "Trace battery → power distribution/controller → motor, and stick → receiver → flight controller → motor command. Show how sensors close the feedback loop."
+      ],
+      [
+        "Day 1 · 23–42",
+        "Build",
+        "With batteries out and props off, teams assemble the frame, fit the guards, seat compatible motors and connect harnesses per the manual. Photograph or sketch connections."
+      ],
+      [
+        "Day 1 · 42–48",
+        "Bench signoff",
+        "Instructor checks mounting, connectors, orientation and cable clearance. Begin no powered check until it is signed off."
+      ],
+      [
+        "Day 2 · 0–35",
+        "Diagnose and repair",
+        "Students use symptom → hypothesis → check → change → retest. Teacher controls power; follow the model-specific bench procedure with propellers removed for motor checks."
+      ],
+      [
+        "Day 2 · 35–48",
+        "Acceptance test",
+        "If approved, install correct props with power disconnected and verify guards. Instructor runs the first guarded low hover in the cleared indoor area. Learners record evidence and explain it."
+      ]
+    ],
+    "scenario": "Bench case. The assigned craft does not arm for flight. The teacher gives the crew a printed bench observation: during an approved prop-off motor check, motor 3 did not respond and the other three did. The battery is now disconnected.",
+    "prompts": [
+      "Mark the power and signal paths. Name two possible causes for the observation.",
+      "Record one safe first check, one change, and how you will verify the result.",
+      "Explain how this method also applies to diagnosing a low-voltage doorbell circuit or an LED circuit."
+    ],
+    "key": "A loose motor harness or a failed motor are plausible. Start with a de-energized visual and connector check according to the manufacturer. Reconnect the known loose plug with power off and retest with the same approved setup. Replace parts only after isolating the fault.",
+    "access": "Use a large labeled photo of the wiring, keyed plug charts and roles for assembly, evidence and quality control. Extension: compare before and after data and explain one plausible alternative failure.",
+    "evidence": "Individual annotated system diagram, crew build signoff, fault log showing one controlled change and a repeatable verification."
+  },
+  {
+    "id": "photo-mission",
+    "title": "Tell a story from above",
+    "level": "Aerial photography and digital citizenship",
+    "duration": "Three 48-minute periods",
+    "target": "I can plan, capture or curate, edit and defend three aerial frames that communicate one idea while respecting privacy.",
+    "setup": "Preapprove a feature such as an unoccupied garden or field and a flight box. Confirm a weather backup. Prepare the sample aerial photo, a legal practice image set or instructor footage, and access to a district-approved editor.",
+    "materials": "Storyboard and shot list, example aerial photo, camera aircraft for approved outdoor use, district media storage, school devices and an approved editor.",
+    "agenda": [
+      [
+        "Day 1 · 0–12",
+        "Read an image",
+        "Compare a wide establishing shot, a downward view, and an oblique frame using the example card and mock storyboard. Discuss leading lines, horizon, scale and the location of the subject."
+      ],
+      [
+        "Day 1 · 12–48",
+        "Plan",
+        "Each crew selects a purpose, sketches three frames, identifies private areas to exclude, assigns roles and submits its approved shot list."
+      ],
+      [
+        "Day 2 · 0–48",
+        "Capture",
+        "The remote pilot in command approves or calls off the flight. One crew at a time works with the pilot; other crews select reference frames and plan edits. Reschedule student flight practice after a no-go."
+      ],
+      [
+        "Day 3 · 0–30",
+        "Edit",
+        "Select three images, straighten or crop, correct exposure sparingly, write clear captions and check exported files for private details and geotags."
+      ],
+      [
+        "Day 3 · 30–48",
+        "Critique",
+        "Peers identify where each viewer looks first and which frame adds information. Make one revision and document why."
+      ]
+    ],
+    "scenario": "Creative brief. Make an approved outdoor learning space understandable to a visitor using three frames: establish the site, show a useful pattern from above, and give a closer oblique view that explains a detail. Frame the feature without identifying people, homes or vehicle plates.",
+    "prompts": [
+      "For each frame, sketch subject, camera angle, light direction and the feature it explains.",
+      "Record the go/no-go result, image source, filename and privacy check for each selected frame.",
+      "Write a one-sentence caption for each image and explain one revision you made after feedback."
+    ],
+    "key": "A strong collection shows context, layout and a useful detail, with no identifying content. If someone walks into the shot area, stop or delay capture. An approved existing image set can support the same composition and editing assessment.",
+    "access": "Offer keyboard-accessible editing, narrated visual descriptions, alternative controller access by individual plan and an equal-credit planning or editing role. Extension: compare shadows or subject visibility at two times of day.",
+    "evidence": "Shot list, three captioned images, visual critique and revision, completed privacy check and flight log or documented backup image source."
+  }
+]

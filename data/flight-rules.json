@@ -1,0 +1,92 @@
+{
+  "items": [
+    [
+      "Default for outdoor flights",
+      "The proposal uses FAA Part 107 for school outdoor flight and photography. A district-approved adult with a current FAA Remote Pilot Certificate serves as remote pilot in command. Confirm knowledge recency, operating authority, district permission, site access, aircraft eligibility and staffing before scheduling any outdoor flight. The pilot in command approves each launch and can end a flight at any time.",
+      "14 CFR Part 107",
+      "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107"
+    ],
+    [
+      "Students can fly under direct supervision",
+      "Students without a Part 107 certificate may handle the flight controls only while the remote pilot in command directly supervises and can immediately take direct control. Verify that takeover works with the selected aircraft and controller before student flight. Age 16 is the minimum for obtaining a Part 107 certificate. Outdoor classroom rotations use one active aircraft per supervising pilot, and the course gives eligible students a path to prepare for the FAA exam.",
+      "14 CFR §107.12",
+      "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/subpart-B/section-107.12"
+    ],
+    [
+      "Indoor operations and student builds",
+      "Part 107 does not apply to flight wholly indoors. The classroom standard uses a fully enclosed, approved space, guarded microdrones, a clear perimeter, launch clearance, and direct instructor supervision. Inspect student builds with propellers removed for powered bench checks; fly only after the instructor signs off. Keep student builds in the indoor test area unless the district and pilot separately clear the aircraft and site for outdoor operation.",
+      "FAA guidance on indoor-only operations",
+      "https://www.faa.gov/faq/do-faa-rules-and-regulations-apply-commercial-uas-or-drone-operations-conducted-indoors-only"
+    ],
+    [
+      "When the education exception can apply",
+      "Federal law allows qualifying elementary and secondary school instruction or research to count as a recreational purpose under 49 U.S.C. §44809. Each operation still has to meet every applicable condition, including following an FAA-recognized community-based organization’s safety guidelines, passing and carrying proof of TRUST, and meeting airspace and registration rules. This is a separate operating option the district can evaluate for qualifying flights.",
+      "FAA Advisory Circular 91-57D, §§2.2.1.2.1 and 3.2.2",
+      "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_91-57D.pdf"
+    ],
+    [
+      "Registration and Remote ID",
+      "Register and mark each outdoor Part 107 aircraft, including aircraft weighing less than 250 grams, and carry proof of registration. Remote ID broadcasts identification and location information. Verify standard Remote ID or an FAA-accepted broadcast module with the correct serial number in the registration. An eligible aircraft without Remote ID may fly only inside an approved FAA-Recognized Identification Area (FRIA) under the applicable conditions, absent specific FAA authorization. A FRIA addresses Remote ID only. Registration and other operating rules still apply.",
+      "FAA registration guidance",
+      "https://www.faa.gov/uas/getting_started/register_drone"
+    ],
+    [
+      "Airspace and mission release",
+      "Review the site for airspace, active flight restrictions, other aircraft, obstacles, people and ground hazards before each outdoor flight. B4UFLY services help with situational awareness. When required in Class B, C, D or the airport surface area of Class E, get prior FAA airspace authorization through LAANC where available or FAA DroneZone as appropriate. Follow the lowest applicable altitude limit from regulation, authorization and the district’s own operating plan. District site permission and FAA airspace authorization serve different purposes.",
+      "FAA airspace authorization and LAANC",
+      "https://www.faa.gov/uas/getting_started/laanc"
+    ],
+    [
+      "Keep the aircraft in sight and clear of people",
+      "Use unaided visual line of sight, keep the crew in effective communication and yield to other aircraft. The class uses a stricter standard than the FAA’s conditional permissions: daylight only, a bounded flight area, and no flight over people, traffic or occupied vehicles. An observer calls out intrusions or hazards and anyone in the crew can call ‘land.’ Practice camera movements inside the flight boundary with a clear route and a designated alternate landing area.",
+      "14 CFR Part 107, §§107.29–107.49 and Subpart D",
+      "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/subpart-B"
+    ],
+    [
+      "Respond to incidents and near misses",
+      "Stop the operation, protect people, call for help as needed, follow district emergency procedures, ground the equipment, and log the event and corrective action. Under Part 107, the pilot in command must report to the FAA within 10 calendar days for serious injury, any loss of consciousness, or non-drone property damage above $500 in repair cost or fair market value for a total loss. The district can require immediate internal reporting even when the FAA threshold is not met. Assess any separate NTSB reporting obligations as applicable.",
+      "14 CFR §107.9",
+      "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/subpart-A/section-107.9"
+    ],
+    [
+      "Aerial photography and privacy",
+      "Use approved subjects such as open landscapes, empty campus features, or staged targets. Follow district media and retention rules. Keep originals in district-approved storage, and screen frames and metadata before sharing. Use a private class gallery by default and require district review before public release. A photo or video can be an education record under FERPA if it directly relates to a student and the school or its agent maintains it. Pennsylvania also restricts intentional or knowing drone surveillance of another person in a private place.",
+      "U.S. Department of Education guidance on photos and FERPA",
+      "https://studentprivacy.ed.gov/faq/faqs-photos-and-videos-under-ferpa"
+    ]
+  ],
+  "sources": [
+    [
+      "49 U.S.C. §44809 and educational-use statutory note",
+      "https://uscode.house.gov/us/usc/t49/s44809/"
+    ],
+    [
+      "FAA Recreational UAS Safety Test (TRUST)",
+      "https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates"
+    ],
+    [
+      "FAA Remote Pilot Certificate requirements and recurrent training",
+      "https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot"
+    ],
+    [
+      "FAA Remote ID and compliance options",
+      "https://www.faa.gov/uas/getting_started/remote_id"
+    ],
+    [
+      "FAA-Recognized Identification Areas (FRIAs)",
+      "https://www.faa.gov/uas/getting_started/remote_id/fria"
+    ],
+    [
+      "FAA B4UFLY service providers",
+      "https://www.faa.gov/uas/getting_started/b4ufly"
+    ],
+    [
+      "Pennsylvania law on unlawful use of unmanned aircraft (18 Pa.C.S. §3505)",
+      "https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/18/00.035.005.000..HTM"
+    ],
+    [
+      "FAA Aviation & Space Education resources",
+      "https://www.faa.gov/education"
+    ]
+  ]
+}

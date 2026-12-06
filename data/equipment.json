@@ -1,0 +1,181 @@
+{
+  "items": [
+    [
+      "Indoor fleet",
+      "Robolink CoDrone EDU Standard (black), individual kit",
+      3,
+      6,
+      249,
+      249,
+      "Manufacturer list price. Includes controller, two rechargeable flight packs, a dual charger, spare props and prop removal tool. Use the integrated propeller guards and an enclosed indoor course. The trainer is for flight skills and coding; the separate camera drone is for imaging.",
+      "Robolink individual kit",
+      "https://www.robolink.com/products/codrone-edu"
+    ],
+    [
+      "Indoor fleet",
+      "CoDrone EDU Power Pack",
+      2,
+      4,
+      35,
+      35,
+      "Manufacturer list price. Extra vendor batteries and charger capacity for rotation.",
+      "Robolink Power Pack",
+      "https://www.robolink.com/products/power-pack-codrone-edu"
+    ],
+    [
+      "Build & repair",
+      "CoDrone EDU four-motor set",
+      2,
+      4,
+      35,
+      35,
+      "Manufacturer list price. Practice matched-direction plug-in replacements on a disconnected aircraft per the manufacturer procedure. Teach soldering on separate low-voltage practice boards.",
+      "Robolink four-motor set",
+      "https://www.robolink.com/products/motors-codrone-edu"
+    ],
+    [
+      "Build & repair",
+      "CoDrone EDU Standard frame with integral guards",
+      2,
+      4,
+      15,
+      15,
+      "Manufacturer list price. Verify lead time; the source displayed a backorder notice. The black Standard frame is specific to this model. Reuse a known-good trainer base and electronics for the controlled rebuild.",
+      "Robolink replacement frame",
+      "https://www.robolink.com/products/codrone-edu-frame"
+    ],
+    [
+      "Build & repair",
+      "CoDrone EDU four-propeller spare set",
+      3,
+      6,
+      10,
+      10,
+      "Manufacturer list price. Extra props beyond the starter set. Keep matched pairs and retain the supplier-specified orientation.",
+      "Robolink spare props",
+      "https://www.robolink.com/products/propellers-codrone-edu"
+    ],
+    [
+      "Build & repair",
+      "Bench box: precision drivers, blunt tweezers, trays, multimeter and low-voltage practice materials",
+      3,
+      6,
+      35,
+      65,
+      "Planning allowance per shared bench. Count existing electronics tools before buying. Use separate de-energized parts or low-voltage practice circuits for meter work; leave the camera drone intact.",
+      "Robolink repair procedure",
+      "https://help.robolink.com/article/ryhnepa7bi-how-do-i-replace-the-motors-on-my-co-drone-edu"
+    ],
+    [
+      "Camera fleet",
+      "DJI Mini 4 Pro Fly More Combo Plus (DJI RC 2), U.S. model CP.MA.00000740.01",
+      1,
+      1,
+      1159,
+      1159,
+      "Manufacturer list price. DJI direct did not show buyable stock. Ask a district-approved U.S. reseller to confirm inventory, warranty, exact SKU and eligibility. Includes display controller, compatible Plus batteries and charging hub. Its stabilized camera supports the shared photo station.",
+      "DJI Fly More Combo Plus listing",
+      "https://store.dji.com/product/dji-mini-4-pro-combo-plus-rc-2"
+    ],
+    [
+      "Camera fleet",
+      "Media and field kit: approved microSD, reader, pad, markers and anemometer",
+      1,
+      1,
+      70,
+      140,
+      "Planning allowance. Use a district-managed drive for originals and exports. Keep the landing pad and boundary markings visible without restricting exits.",
+      "",
+      ""
+    ],
+    [
+      "Camera fleet",
+      "FAA Part 107 registration",
+      1,
+      1,
+      5,
+      5,
+      "Published FAA fee per outdoor camera aircraft, valid for three years. The indoor trainers and rebuilds are planned for wholly indoor practice only.",
+      "FAA registration fees",
+      "https://www.faa.gov/uas/getting_started/register_drone"
+    ],
+    [
+      "Flight safety",
+      "Indoor flight net/enclosure, safe anchors and floor-zone supplies",
+      1,
+      1,
+      225,
+      450,
+      "Planning allowance. Facilities approves enclosure size, mounting and clearances, plus safe access and storage before ordering. One aircraft flies at a time.",
+      "",
+      ""
+    ],
+    [
+      "Flight safety",
+      "Battery station and storage, approved charging supplies and AA controller cells",
+      1,
+      1,
+      130,
+      260,
+      "Planning allowance. Reuse facilities-approved lockable storage if available. Include condition tags, insulated terminals, manufacturer-matched chargers and enough AA cells for the controllers.",
+      "",
+      ""
+    ],
+    [
+      "Flight safety",
+      "Eye protection and equipment inventory labels",
+      24,
+      24,
+      3,
+      8,
+      "Planning allowance per student; stock one set per student or reuse district-approved protection.",
+      "",
+      ""
+    ],
+    [
+      "Software",
+      "District-managed computers and approved editing tools",
+      6,
+      6,
+      0,
+      0,
+      "Assumes six existing crew computers. Verify USB/data permissions, browser support and whether Python can be installed. Start with vendor Blockly and an existing photo editor. Any incremental license or device cost requires a new quote.",
+      "Robolink device and coding information",
+      "https://www.robolink.com/products/codrone-edu"
+    ]
+  ],
+  "notes": [
+    "Pricing reviewed December 6, 2026 in USD. Manufacturer and catalog prices are public references, not binding quotes. Allowances are labeled. Totals exclude tax, shipping, staffing, insurance changes, paid software, large facility alterations and individual student Part 107 tests.",
+    "Pilot: 24 students in six crews of four share three trainer kits. Half the crews use the indoor rotations while the others do bench, simulation or editing work. Full rollout: one trainer per crew for inspections and setup, with one active aircraft per flight area and a single shared instructional operation at any given time.",
+    "The build lab is a guarded microdrone rebuild, not a scratch-built outdoor aircraft. Students trace power and control, transfer supported modules into a matching frame, swap supplier-approved parts, document the work and perform a supervised checkout. Run the test inside the approved enclosure.",
+    "For the Mini 4 Pro candidate, verify the U.S. aircraft label FCC ID SS3-MT4MFVD23, accepted FAA Remote ID declaration RID000000713-1 and successful Remote ID broadcast on the actual controller, firmware and Plus battery combination before flights. DJI's guidance says the Mini 4 Pro activates Remote ID only with the Plus battery on the cited firmware. Save the unit's Remote ID serial and register the aircraft for Part 107 before use outdoors.",
+    "Before purchase, district procurement checks funding restrictions, its vendor eligibility list, current FCC authorization, warranty and supply. Some federal funding restricts covered foreign UAS procurement or use. If the camera model cannot clear those checks, have purchasing quote a permitted Standard Remote ID model with a stabilized camera and school-approved data handling. Run indoor and editing lessons with approved sample imagery until that camera is available.",
+    "Suggested annual consumables allowance: $150 to $350 for trainer packs, motors, props, labels and media, subject to usage. Keep a spare unit or a borrow-and-repair plan as enrollments grow."
+  ],
+  "sources": [
+    [
+      "FAA accepted Mini 4 Pro Remote ID declaration",
+      "https://uasdoc.faa.gov/listDocs/RID000000713"
+    ],
+    [
+      "DJI Remote ID battery and firmware guidance",
+      "https://support.dji.com/help/content?customId=en-us03400007747&lang=en&re=US&spaceId=34"
+    ],
+    [
+      "FCC Covered List",
+      "https://www.fcc.gov/supplychain/coveredlist"
+    ],
+    [
+      "FCC fact sheet on prior authorizations",
+      "https://docs.fcc.gov/public/attachments/DOC-417528A1.pdf"
+    ],
+    [
+      "Adorama U.S. reseller catalog reference",
+      "https://www.adorama.com/dji-mini-4-pro-drone-fly-more-combo-plus-rc-2-remote/p/djim4prrcfmp"
+    ],
+    [
+      "OMB guidance on federal award restrictions (Appendix D)",
+      "https://www.energy.gov/sites/default/files/2026-01/M-26-02%20Ensuring%20Government%20Use%20of%20Secure%20Unmanned%20Aircraft%20Systems%20and%20Supporting%20United%20States%20Producers.pdf#page=10"
+    ]
+  ]
+}
