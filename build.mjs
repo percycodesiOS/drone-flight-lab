@@ -28,9 +28,9 @@ const official = {
   voTech:'https://www.svsd.net/academics/program-of-studies/grades-7-8/more/butler-county-area-vocational-technical-school',
   steels:'https://www.pa.gov/content/dam/copapwp-pagov/en/education/documents/instruction/assessment-and-accountability/pssa/assessment-anchors/k-12%20steels%20standards_2023.pdf'
 };
-const nav = [['Overview','./'],['Semester','semester.html'],['Full year','year.html'],['Sample lessons','lessons.html'],['Handouts','handouts.html'],['Flight safety','flight.html'],['Budget','equipment.html']];
+const nav = [['Overview','./'],['Presentation','presentation.html'],['Semester','semester.html'],['Full year','year.html'],['Sample lessons','lessons.html'],['Handouts','handouts.html'],['Flight safety','flight.html'],['Budget','equipment.html']];
 function page(title,file,body,desc='Grades 9–12 curriculum proposal for Seneca Valley.'){
-  const html = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="'+esc(desc)+'"><meta name="theme-color" content="#0d2820"><title>'+esc(title)+' | Drone Flight Lab</title><link rel="stylesheet" href="assets/site.css"></head><body>'+
+  const html = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="'+esc(desc)+'"><meta name="theme-color" content="#0d2820"><title>'+esc(title)+' | Drone Flight Lab</title><link rel="stylesheet" href="assets/site.css">'+(file==='presentation.html'?'<link rel="stylesheet" href="assets/presentation.css">':'')+'</head><body>'+
     '<a class="skip" href="#main">Skip to content</a><header class="header"><div class="shell header-inner"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">⨁</span> Drone Flight Lab</a><nav class="nav" aria-label="Main">'+nav.map(([label,href])=>'<a href="'+href+'"'+((file==='index.html'&&href==='./')||href===file?' aria-current="page"':'')+'>'+label+'</a>').join('')+'</nav></div></header>'+
     '<main id="main">'+body+'</main><footer class="footer '+(file==='index.html'?'overview-footer':'')+'"><div class="shell"><span>Independent curriculum proposal for Seneca Valley • December 2026</span><span>'+link('Meeting brief','brief.html')+' · '+link('References','references.html')+'</span></div></footer></body></html>\n';
   writeFileSync(new URL(file, here), html);
@@ -72,7 +72,7 @@ const mission = section('District alignment','Why this belongs at Seneca Valley'
   callout('<strong>Local scheduling consideration.</strong> The district is publishing active updates about secondary-campus construction and changing campus access. Select and walk the outdoor site with Buildings and Grounds before the term, and recheck access before each mission. Keep an enclosed indoor option on the schedule. '+link('District construction updates',official.constru)), 'sv-fit');
 
 page('Curriculum proposal','index.html',
-  '<section class="hero"><div class="shell hero-inner"><div class="intro"><p class="eyebrow">High school curriculum proposal · Grades 9–12</p><h1>Drone<br> Flight <span>Lab.</span></h1><p class="lede">Students build and troubleshoot a real drone, learn to fly it safely, and tell a story from the air.</p><div class="button-row">'+button('Open meeting brief','brief.html')+button('Compare course options','#course-options',true)+'</div></div><figure class="hero-media"><img src="assets/aerial-river.webp" width="1800" height="1714" alt="An aerial photograph of a river winding through green forest"><figcaption>Aerial photography example · '+link('Tom Fisk / Pexels',photoUrl)+'</figcaption></figure></div></section>'+
+  '<section class="hero"><div class="shell hero-inner"><div class="intro"><p class="eyebrow">High school curriculum proposal · Grades 9–12</p><h1>Drone<br> Flight <span>Lab.</span></h1><p class="lede">Students build and troubleshoot a real drone, learn to fly it safely, and tell a story from the air.</p><div class="button-row">'+button('Start meeting presentation','presentation.html')+button('Compare course options','#course-options',true)+'</div></div><figure class="hero-media"><img src="assets/aerial-river.webp" width="1800" height="1714" alt="An aerial photograph of a river winding through green forest"><figcaption>Aerial photography example · '+link('Tom Fisk / Pexels',photoUrl)+'</figcaption></figure></div></section>'+
   '<div class="stats"><div class="shell">'+[['9–12','Open to new learners'],['18 or 36 weeks','Two course options'],['Six student crews','24-seat planning model'],['One capstone','Build, fly and tell a story']].map(([x,y])=>'<div class="stat"><strong>'+x+'</strong><span>'+y+'</span></div>').join('')+'</div></div>'+
   wrapped(section('Course design','Two ways to launch',
     grid(card('Recommended first offering','Semester · 18 weeks',P('A complete introductory elective. Students earn flight privileges, build a guarded microdrone and finish a three-image photo story.')+button('View semester outline','semester.html'))+
@@ -194,8 +194,62 @@ page('Fleet and budget','equipment.html',wrapped(top('Purchasing proposal','Flee
     callout('<strong>Purchase sequence.</strong> Inventory what the school already has, clear the equipment with the district, and obtain written quotes. Order one trainer first if feasible and verify charging, repair, programming and controls on a district device before buying the balance.'))));
 
 const meetingIntro = 'I’d start with one semester section. Students would earn their flight privileges, build and troubleshoot a guarded drone, and finish with an aerial photo story. I also have a full-year version ready if we want a deeper engineering and media elective.';
+const slides = [
+  {
+    id:'pitch', topic:'The idea', title:'Build it. Fly it. Tell a story.', time:'30 seconds',
+    summary:'A hands-on elective for grades 9–12 that connects Residential Electronics, safe flight, and aerial photography.',
+    say:'I’d like to propose a semester Drone Flight Lab. Students would learn how a drone works, earn the chance to fly it under supervision, and use aerial photography to tell a story. It builds on the same troubleshooting habits I’d teach in Residential Electronics.'
+  },
+  {
+    id:'student-work', topic:'The student experience', title:'Three things every student can show', time:'40 seconds',
+    points:[
+      ['Flight record','Make a go/no-go decision, practice a stop call, and demonstrate controlled flight.'],
+      ['Build and repair log','Trace power and signal, rebuild a guarded drone, and verify one repair.'],
+      ['Three-image photo story','Plan the shots, edit and caption a short sequence, and check what can be shared.']
+    ],
+    say:'The district talks about safety, digital citizenship, and innovation. Here’s what that looks like in class. Students earn flight privileges by demonstrating safe decisions. They use evidence to explain a repair. Before sharing a photo, they explain what they chose to keep out of the frame. That gives students a real connection to both engineering and media pathways.'
+  },
+  {
+    id:'demo', topic:'The classroom demonstration', title:'Show one lesson and two student sheets', time:'90 seconds',
+    materials:[
+      ['Start here','Build it. Find the fault.','lessons.html#bench-lab','Open the timed lesson. Point to the disconnected motor case and the teacher’s bench signoff.'],
+      ['Then show','Build and repair log','handouts.html#bench-lab','Point to the spaces for the symptom, one change, and the retest.'],
+      ['Finish with','Aerial photo storyboard','handouts.html#photo-mission','Point to the three frames: establish the site, show a pattern, and explain a detail.']
+    ],
+    say:'Here’s a lesson I could teach. One motor didn’t respond during a prop-off check. The students get the observation and a powered-off trainer. They trace the wiring, make one safe check, and write down how they’ll prove the repair. This is what I’d collect from them. Then here’s the storyboard that takes the class from the bench to purposeful photography.',
+    cue:'If you only have time to open one artifact, show the build and repair log. Ask him to look at what a student has to explain before the repair counts.'
+  },
+  {
+    id:'operations', topic:'The first offering', title:'Start with one semester', time:'45 seconds',
+    points:[
+      ['18 weeks','One section of up to 24 students, using six crews of four.'],
+      ['One aircraft in flight','Guarded trainers indoors. Use the shared camera drone outdoors only with district approval and direct supervision.'],
+      [pilot,'Equipment planning estimate. Existing equipment, written quotes, and district approval will determine the actual cost.']
+    ],
+    say:'I’d start with one semester and one section. Crews rotate through flight, the bench, and editing, with one aircraft in flight at a time. We start indoors. Outdoor camera missions happen only after the site and operating plan are approved. I’ve built the full-year option too, so we know what expansion would look like.',
+    resources:[['Semester outline','semester.html#weekly-map'],['Itemized budget','equipment.html']]
+  },
+  {
+    id:'ask', topic:'The decision', title:'Ask for one pilot section', time:'35 seconds',
+    summary:'Request support for one semester pilot and identify the next approval step.',
+    say:'Would you support moving forward with one semester pilot for up to 24 students? If so, what’s the next step to get it into the approval process, and who should I work with on scheduling, the flight spaces, and the equipment quote?',
+    cue:'Pause for his answer. If he needs more information, ask: “What would you need to see from me before you could support the pilot?” Close by agreeing on who owns the next step and when to follow up.',
+    resources:[['One-page brief (PDF)','downloads/meeting-brief.pdf']]
+  }
+];
+const slideMarkup = slides.map((s,i)=>'<section class="meeting-slide" id="'+s.id+'" aria-labelledby="title-'+s.id+'"><div class="slide-card"><div class="slide-kicker"><p class="eyebrow">'+esc(s.topic)+'</p><span aria-hidden="true">'+String(i+1).padStart(2,'0')+' / 05</span></div>'+
+  '<h2 id="title-'+s.id+'" tabindex="-1">'+esc(s.title)+'</h2>'+
+  (s.summary?'<p class="slide-lede">'+esc(s.summary)+'</p>':'')+
+  (s.points?'<ul class="slide-points">'+s.points.map(([label,desc])=>'<li><strong>'+esc(label)+'</strong><span>'+esc(desc)+'</span></li>').join('')+'</ul>':'')+
+  (s.materials?'<ol class="slide-materials">'+s.materials.map(([step,label,url,desc])=>'<li><span class="eyebrow">'+esc(step)+'</span>'+link(label,url)+P(esc(desc))+'</li>').join('')+'</ol>':'')+
+  (s.resources?'<div class="slide-resources">'+s.resources.map(([label,url])=>link(label,url)).join('')+'</div>':'')+
+  '</div><details class="speaker"><summary>Speaker notes<span>'+esc(s.time)+'</span></summary><div class="speaker-copy"><p class="speaker-quote">“'+esc(s.say)+'”</p>'+(s.cue?P(esc(s.cue)):'')+'</div></details></section>').join('');
+page('Meeting presentation','presentation.html',wrapped(top('Meeting presentation','Drone Flight Lab','Five slides, about four minutes including the lesson demo.')+
+  '<div class="deck" data-deck><nav class="deck-controls no-print" aria-label="Slideshow" hidden><div><button type="button" class="button secondary" data-prev>Previous</button><button type="button" class="button" data-next>Next slide</button></div><p data-progress role="status" aria-live="polite"></p></nav>'+slideMarkup+'</div>'+
+  '<p class="small deck-hint no-print" hidden>Use the arrow keys to move between slides. Open Speaker notes to see what to say.</p>'+
+  '<script src="assets/presentation.js" defer></script>','meeting-deck'));
 page('Meeting brief','brief.html',wrapped(top('Decision brief · Grades 9–12','Drone Flight Lab','Proposed Applied Engineering and Technology elective for Seneca Valley.')+
-  '<div class="no-print">'+links([['Download one-page PDF','downloads/meeting-brief.pdf'],['Course outlines','./#course-options'],['Sample lessons','lessons.html'],['Itemized budget','equipment.html']])+'</div>'+
+  '<div class="no-print">'+links([['Start meeting presentation','presentation.html'],['Download one-page PDF','downloads/meeting-brief.pdf'],['Course outlines','./#course-options'],['Sample lessons','lessons.html'],['Itemized budget','equipment.html']])+'</div>'+
   callout('<strong>Recommendation.</strong> Start with an 18-week elective for up to 24 students. Expand to the 36-week version after reviewing demand, equipment reliability and student work.')+
   '<section class="section"><h2>What a student walks away with</h2>'+P('A safety and flight skills record, a guarded microdrone build and repair log, and a three-image aerial photo story. The year course adds repeated design tests, a programming lab and a client-style portfolio defense.')+'</section>'+
   '<section class="section"><h2>Why it fits Seneca Valley</h2>'+P('Flight signoffs make safety and accountability visible. Student-led design and troubleshooting make the work challenging. Consent-aware photography gives digital citizenship a practical purpose. The course connects directly to Industry and Engineering Technology and Arts, Communication, and Media.')+'</section>'+
