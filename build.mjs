@@ -20,7 +20,7 @@ const official = {
   mission:'https://www.svsd.net/our-district/about-seneca-valley/about-seneca-valley',
   lead:'https://www.svsd.net/academics/lead/overview',
   plan:'https://www.svsd.net/academics/future-ready-comprehensive-plan',
-  pathway:'https://files.svsd.net/POS/selectpathway.asp',
+  pathway:'https://www.svsd.net/academics/program-of-studies/grades-9-12',
   projects:'https://shs.svsd.net/programs/graduation-project/industry-engineering-and-technology-pathway',
   studies:'https://www.svsd.net/academics/program-of-studies/grades-9-12',
   media:'https://www.svsd.net/departments/communications/media-consent',
@@ -50,9 +50,9 @@ const evidence = [
   ['Safety and decision-making','25%','Preflight, go/no-go case, clear abort and handoff. Every critical item is required to advance to live controls.'],
   ['Flight and crew skills','20%','A controlled takeoff, hover, turn and landing or an approved accessible performance option. Record individual skills and crew communications.'],
   ['Engineering and electronics','30%','Individual system diagram plus team assembly, fault isolation, test record and revision.'],
-  ['Photography and capstone','25%','Approved shot plan, three captioned images or curated backup frames, privacy review, one documented revision and an individual explanation.']
+  ['Photography and capstone','25%','Approved shot plan, three captioned images or teacher-provided backup frames, privacy review, one documented revision and an individual explanation.']
 ];
-const outcomes = ['Identify how the battery, motors, controller, radio and sensors work together.','Use checklists, weather and airspace information to make and communicate a flight decision.','Demonstrate flight control and complete each crew role with clear communication.','Assemble or rebuild a guarded microdrone, diagnose a fault and document a repeatable test.','Plan, capture or curate, edit and defend an aerial photo story with a privacy review.','Connect one project artifact to a career and identify an appropriate next step.'];
+const outcomes = ['Identify how the battery, motors, controller, radio and sensors work together.','Use checklists, weather and airspace information to make and communicate a flight decision.','Demonstrate flight control and complete each crew role with clear communication.','Assemble or rebuild a guarded microdrone, diagnose a fault and document a repeatable test.','Plan, capture or select, edit and defend an aerial photo story with a privacy review.','Connect one project artifact to a career and identify an appropriate next step.'];
 const mission = section('District alignment','Why this belongs at Seneca Valley',
   P('Seneca Valley’s mission calls for a safe, nurturing environment, academic challenge, digital citizenship, innovation and global awareness in partnership with families and the community. In my class, that starts with a simple expectation. A student who sees a problem can stop a flight, and the whole crew listens. ' + link('District mission statement',official.mission))+
   grid(
@@ -68,16 +68,16 @@ const mission = section('District alignment','Why this belongs at Seneca Valley'
     tr(['Education, Public Safety, and Law','Simulated site-safety brief and coordination plan','Emergency management or parks staff'])
   ])+
   P('I’d place the course in Applied Engineering and Technology. A student interested in going further could take the portfolio to counseling to discuss the Engineering Certification Program or Butler County Area Vocational-Technical School. Graduation-project credit, ECP recognition and outside credentials have separate approval requirements.')+
-  links([['SV career pathway guide',official.pathway],['Engineering project pathway',official.projects],['Grade 9–12 program of studies',official.studies],['LEAD',official.lead],['Future Ready plan',official.plan],['Vo-Tech information',official.voTech]])+
-  callout('<strong>Local scheduling consideration.</strong> The district is publishing active updates about secondary-campus construction and changing campus access. Select and walk the outdoor site with Buildings and Grounds before the term, and recheck access before each mission. Keep an enclosed indoor option on the schedule. '+link('District construction updates',official.constru)), 'sv-fit');
+  links([['Grade 9–12 program of studies & pathways',official.studies],['Engineering project pathway',official.projects],['LEAD',official.lead],['Future Ready plan',official.plan],['Vo-Tech information',official.voTech]])+
+  callout('<strong>Local scheduling consideration:</strong> The district is publishing active updates about secondary-campus construction and changing campus access. Select and walk the outdoor site with Buildings and Grounds before the term, and recheck access before each mission. Keep an enclosed indoor option on the schedule. '+link('District construction updates',official.constru)), 'sv-fit');
 
 page('Curriculum proposal','index.html',
-  '<section class="hero"><div class="shell hero-inner"><div class="intro"><p class="eyebrow">Kenneth Macek · High school proposal · Grades 9–12</p><h1>Drone<br> Flight <span>Lab.</span></h1><p class="lede">I want my students to be able to explain how their drone works, fix a problem with their crew, and bring back three photos that tell a story.</p><div class="button-row">'+button('Start meeting presentation','presentation.html')+button('Compare course options','#course-options',true)+'</div></div><figure class="hero-media"><img src="assets/aerial-river.webp" width="1800" height="1714" alt="An aerial photograph of a river winding through green forest"><figcaption>Aerial photography example · '+link('Tom Fisk / Pexels',photoUrl)+'</figcaption></figure></div></section>'+
+  '<section class="hero"><div class="shell hero-inner"><div class="intro"><p class="eyebrow">Kenneth Macek · High school proposal · Grades 9–12</p><h1>Drone<br> Flight <span>Lab</span></h1><p class="lede">I want my students to be able to explain how their drone works, fix a problem with their crew, and bring back three photos that tell a story.</p><div class="button-row">'+button('Start meeting presentation','presentation.html')+button('Compare course options','#course-options',true)+'</div></div><figure class="hero-media"><img src="assets/aerial-river.webp" width="1800" height="1714" alt="An aerial photograph of a river winding through green forest"><figcaption>Aerial photography example · '+link('Tom Fisk / Pexels',photoUrl)+'</figcaption></figure></div></section>'+
   '<div class="stats"><div class="shell">'+[['9–12','Open to new learners'],['18 or 36 weeks','Two course options'],['Six student crews','24-seat planning model'],['One capstone','Build, fly and tell a story']].map(([x,y])=>'<div class="stat"><strong>'+x+'</strong><span>'+y+'</span></div>').join('')+'</div></div>'+
   wrapped(section('Course design','Why I’d start with a semester',
-    P('Teaching CIRC has shown me how much changes when every kid has a job and the team has a problem worth solving. I want to bring that into high school. One student might notice a loose connection. Another might ask how the crew will know the repair worked. I want both of them to be able to explain the answer.')+grid(card('Recommended first offering','Semester · 18 weeks',P('A complete introductory elective. Students earn flight privileges, build a guarded microdrone and finish a three-image photo story.')+button('View semester outline','semester.html'))+
+    P('Before teaching grades 5–6 CIRC, I taught high school programming, animation, and 3D design. Both rooms showed me how much changes when every student has a real job and the team has a problem worth solving. I want to bring that back into high school. One student might notice a loose connection. Another might ask how the crew will know the repair worked. I want both of them to be able to explain the answer.')+grid(card('Recommended first offering','Semester · 18 weeks',P('A complete introductory elective. Students earn flight privileges, build a guarded microdrone and finish a three-image photo story.')+button('View semester outline','semester.html'))+
     card('Expanded offering','Full year · 36 weeks',P('The same foundation with more flight practice, deeper electronics, engineering iteration, crew leadership, programming and an expanded capstone.')+button('View full-year outline','year.html')))+
-    P('<strong>Proposed placement.</strong> Grades 9–12, no prerequisite, one assumed 45–50 minute period per day. I’m proposing a half-credit semester or a one-credit year. I’d work with curriculum and counseling on scheduling and any math elective designation for the programming work.'),'course-options')+
+    P('<strong>Proposed placement:</strong> Grades 9–12, no prerequisite, one assumed 45–50 minute period per day. I’m proposing a half-credit semester or a one-credit year. I’d work with curriculum and counseling on scheduling and any math elective designation for the programming work.'),'course-options')+
   section('Class materials','Inside the flight lab',
     grid(card('01 · Teach','Three complete sample lessons',P('A go/no-go drill, a drone build and repair lab, and a three-day aerial photo mission. Each comes with objectives, timing, access supports and a teacher key.')+link('Open the sample lessons','lessons.html'))+
     card('02 · Print','Classroom and field handouts',P('Flight cards, a bench log, a shot planner, an individual skills checklist, and a grading rubric.')+link('Open the handouts','handouts.html'))+
@@ -86,7 +86,7 @@ page('Curriculum proposal','index.html',
   mission+
   section('Teaching bridge','What connects it to Residential Electronics?',
     P('Students use a low-voltage doorbell or LED trainer to practice reading a wiring diagram, checking continuity with power isolated and documenting a single change. Then they follow the same sequence to find a fault in a drone harness. Classroom drone work uses only the manufacturer’s battery and electrical procedures.')+
-    P('<strong>Evidence to show.</strong> Put the doorbell schematic beside a drone power and signal diagram. Ask the student to identify a source, conductor, control and load, then explain how an intermittently seated connector would change the test plan.'))));
+    P('<strong>Evidence to show:</strong> Put the doorbell schematic beside a drone power and signal diagram. Ask the student to identify a source, conductor, control and load, then explain how an intermittently seated connector would change the test plan.'))));
 
 function schedule(rows, word){
   const groups = Map.groupBy(rows, r=>r[0]);
@@ -249,9 +249,9 @@ page('Meeting presentation','presentation.html',wrapped(top('Meeting presentatio
   '<script src="assets/presentation.js" defer></script>','meeting-deck'));
 page('Meeting brief','brief.html',wrapped(top('Kenneth Macek · Grades 9–12','Drone Flight Lab','My proposal for a high school Applied Engineering and Technology elective at Seneca Valley.')+
   '<div class="no-print">'+links([['Start meeting presentation','presentation.html'],['Download one-page PDF','downloads/meeting-brief.pdf'],['Course outlines','./#course-options'],['Sample lessons','lessons.html'],['Itemized budget','equipment.html']])+'</div>'+
-  callout('<strong>My request.</strong> I’d like to pilot one 18-week section for up to 24 students. At the end of the semester, I’d bring back their work, our equipment costs and their interest in a second semester.')+
+  callout('<strong>My request:</strong> I’d like to pilot one 18-week section for up to 24 students. At the end of the semester, I’d bring back their work, our equipment costs and their interest in a second semester.')+
   '<section class="section"><h2>What a student walks away with</h2>'+P('A safety and flight skills record, a guarded microdrone build and repair log, and a three-image aerial photo story. The year course adds repeated design tests, a programming lab and a client-style portfolio defense.')+'</section>'+
-  '<section class="section"><h2>Why it fits Seneca Valley</h2>'+P('In CIRC, I ask students to work as a team and explain their thinking. I want to carry that into high school. When a crew stops a flight or leaves someone out of a photo to protect their privacy, they can explain why. That matters in engineering and in media.')+'</section>'+
+  '<section class="section"><h2>Why it fits Seneca Valley</h2>'+P('From teaching high school programming, animation, and 3D design to running CIRC today, I ask students to work as a team and explain their thinking. When a crew stops a flight or leaves someone out of a photo to protect their privacy, they can explain why. That matters in engineering and in media.')+'</section>'+
   '<section class="section"><h2>What it takes to start</h2>'+P('Pilot equipment estimate '+pilot+' for three guarded indoor trainers, parts and safety equipment, and one shared outdoor camera drone. Full lab estimate '+full+'. Confirm approved spaces, scheduling, supervised operations, IT and purchasing before launch.')+'</section>'+
   '<section class="section"><h2>What I’d need from the district</h2>'+P('I’d like a curriculum contact and a chance to walk the proposed flight space with facilities and safety staff. With IT and purchasing, I’d confirm what we already own, which equipment the funding allows and what still needs a written quote.')+'</section>'+
   '<section class="section"><h2>What I’d bring back after the pilot</h2>'+P('I’d show the individual flight records, the crews’ repair logs and the finished photo stories. We could review student interest, equipment reliability and any safety incidents before deciding whether to offer the full year.')+'</section>'+
@@ -259,8 +259,8 @@ page('Meeting brief','brief.html',wrapped(top('Kenneth Macek · Grades 9–12','
 
 page('References','references.html',wrapped(top('Source notes','References and credits','District, aviation and product references used in this proposal.')+
   section('District and standards','Seneca Valley and Pennsylvania',links([
-    ['District mission statement',official.mission],['Grade 9–12 program of studies',official.studies],
-    ['LEAD overview',official.lead],['Future Ready Comprehensive Plan',official.plan],['Career pathway descriptions',official.pathway],
+    ['District mission statement',official.mission],['Grade 9–12 program of studies & pathways',official.studies],
+    ['LEAD overview',official.lead],['Future Ready Comprehensive Plan',official.plan],
     ['Engineering project pathway',official.projects],['Secondary campus construction',official.constru],['Media consent',official.media],
     ['Pennsylvania STEELS standards',official.steels]
   ]))+

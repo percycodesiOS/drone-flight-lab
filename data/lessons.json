@@ -34,7 +34,7 @@
         "Collect the go/no-go card. Rehearse any missed critical step and reassess with the revised scenario."
       ]
     ],
-    "scenario": "Practice case. The principal approved Field A for class use. The airspace source says controlled airspace, and there is no FAA authorization. The training aircraft’s class wind cap is 12 mph gusts. Observed gusts are 16 mph. An after-school team is entering the south edge. The battery is charged.",
+    "scenario": "Practice case: The principal approved Field A for class use. The airspace source says controlled airspace, and there is no FAA authorization. The training aircraft’s class wind cap is 12 mph gusts. Observed gusts are 16 mph. An after-school team is entering the south edge. The battery is charged.",
     "prompts": [
       "Record GO or NO-GO and circle the evidence that changes your decision.",
       "Write three conditions that must change before the crew can rebrief.",
