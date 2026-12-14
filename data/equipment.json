@@ -68,14 +68,14 @@
     ],
     [
       "Camera fleet",
-      "DJI Mini 4 Pro Fly More Combo Plus (DJI RC 2), U.S. model CP.MA.00000740.01",
+      "NDAA-compliant Standard Remote ID camera drone package (non-DJI, e.g., U.S. or allied vendor)",
       1,
       1,
       1159,
       1159,
-      "Manufacturer list price. DJI direct did not show buyable stock. Ask a district-approved U.S. reseller to confirm inventory, warranty, exact SKU and eligibility. Includes display controller, compatible Plus batteries and charging hub. Its stabilized camera supports the shared photo station.",
-      "DJI Fly More Combo Plus listing",
-      "https://store.dji.com/product/dji-mini-4-pro-combo-plus-rc-2"
+      "Planning allowance for one shared outdoor stabilized camera aircraft selected from non-Chinese, NDAA- and grant-eligible vendors (excluding FCC Covered List brands such as DJI so federal, Perkins, and state grants remain eligible). District purchasing confirms exact model, Standard Remote ID declaration, U.S. warranty, extra flight packs, and school-approved local media storage.",
+      "FCC Covered List procurement check",
+      "https://www.fcc.gov/supplychain/coveredlist"
     ],
     [
       "Camera fleet",
@@ -148,18 +148,14 @@
     "Pricing reviewed December 6, 2026 in USD. Manufacturer and catalog prices are public references, not binding quotes. Allowances are labeled. Totals exclude tax, shipping, staffing, insurance changes, paid software, large facility alterations and individual student Part 107 tests.",
     "Pilot: 24 students in six crews of four share three trainer kits. Half the crews use the indoor rotations while the others do bench, simulation or editing work. Full rollout: one trainer per crew for inspections and setup, with one active aircraft per flight area and a single shared instructional operation at any given time.",
     "The build lab is a guarded microdrone rebuild, not a scratch-built outdoor aircraft. Students trace power and control, transfer supported modules into a matching frame, swap supplier-approved parts, document the work and perform a supervised checkout. Run the test inside the approved enclosure.",
-    "For the Mini 4 Pro candidate, verify the U.S. aircraft label FCC ID SS3-MT4MFVD23, accepted FAA Remote ID declaration RID000000713-1 and successful Remote ID broadcast on the actual controller, firmware and Plus battery combination before flights. DJI's guidance says the Mini 4 Pro activates Remote ID only with the Plus battery on the cited firmware. Save the unit's Remote ID serial and register the aircraft for Part 107 before use outdoors.",
-    "Before purchase, district procurement checks funding restrictions, its vendor eligibility list, current FCC authorization, warranty and supply. Some federal funding restricts covered foreign UAS procurement or use. If the camera model cannot clear those checks, have purchasing quote a permitted Standard Remote ID model with a stabilized camera and school-approved data handling. Run indoor and editing lessons with approved sample imagery until that camera is available.",
+    "For the outdoor camera aircraft, verify non-Covered-List vendor eligibility, accepted FAA Standard Remote ID declaration, and successful Remote ID broadcast on the actual controller and battery combination before flights. Save the unit's Remote ID serial and register the aircraft for Part 107 before use outdoors.",
+    "Grant and procurement alignment: indoor trainers use Robolink CoDrone EDU (non-DJI), and the shared outdoor camera aircraft is intentionally specified as a non-DJI, NDAA-compliant Standard Remote ID platform so district, state, and federal CTE/Perkins funding stays eligible under FCC Covered List and OMB M-26-02 rules. If purchasing needs lead time on the outdoor camera quote, run indoor and editing lessons with teacher-provided sample imagery until delivery.",
     "Suggested annual consumables allowance: $150 to $350 for trainer packs, motors, props, labels and media, subject to usage. Keep a spare unit or a borrow-and-repair plan as enrollments grow."
   ],
   "sources": [
     [
-      "FAA accepted Mini 4 Pro Remote ID declaration",
-      "https://uasdoc.faa.gov/listDocs/RID000000713"
-    ],
-    [
-      "DJI Remote ID battery and firmware guidance",
-      "https://support.dji.com/help/content?customId=en-us03400007747&lang=en&re=US&spaceId=34"
+      "FAA Remote ID declarations database",
+      "https://uasdoc.faa.gov/listDocs"
     ],
     [
       "FCC Covered List",
@@ -168,10 +164,6 @@
     [
       "FCC fact sheet on prior authorizations",
       "https://docs.fcc.gov/public/attachments/DOC-417528A1.pdf"
-    ],
-    [
-      "Adorama U.S. reseller catalog reference",
-      "https://www.adorama.com/dji-mini-4-pro-drone-fly-more-combo-plus-rc-2-remote/p/djim4prrcfmp"
     ],
     [
       "OMB guidance on federal award restrictions (Appendix D)",
