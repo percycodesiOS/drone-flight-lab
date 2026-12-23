@@ -1,32 +1,32 @@
 {
   "items": [
     [
-      "Default for outdoor flights",
-      "The proposal uses FAA Part 107 for school outdoor flight and photography. A district-approved adult with a current FAA Remote Pilot Certificate serves as remote pilot in command. Confirm knowledge recency, operating authority, district permission, site access, aircraft eligibility and staffing before scheduling any outdoor flight. The pilot in command approves each launch and can end a flight at any time.",
-      "14 CFR Part 107",
-      "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107"
+      "Instructor FAA TRUST Certificate & K-12 Educational Authority",
+      "Kenneth Macek holds an FAA TRUST (The Recreational UAS Safety Test) Certificate. Under federal law (49 U.S.C. §44809 and FAA Advisory Circular 91-57D), qualifying K-12 public school drone instruction and STEM classroom activities operate under the federal educational/recreational exception. That authorizes supervised classroom flight instruction indoors (outside FAA airspace jurisdiction) and outdoors on approved school grounds following FAA-recognized community-based safety guidelines, visual line of sight, airspace checks, and district approval, with zero commercial certification cost to the district.",
+      "49 U.S.C. §44809 & FAA AC 91-57D",
+      "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_91-57D.pdf"
     ],
     [
-      "Students can fly under direct supervision",
-      "Students without a Part 107 certificate may handle the flight controls only while the remote pilot in command directly supervises and can immediately take direct control. Verify that takeover works with the selected aircraft and controller before student flight. Age 16 is the minimum for obtaining a Part 107 certificate. Outdoor classroom rotations use one active aircraft per supervising pilot, and the course gives eligible students a path to prepare for the FAA exam.",
-      "14 CFR §107.12",
-      "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/subpart-B/section-107.12"
+      "Every student earns FAA TRUST before live flight",
+      "Every student completes the free, official FAA TRUST safety test in class and carries proof of completion alongside the instructor's practical safety signoff before touching live controls outdoors. Classroom rotations operate strictly one active aircraft at a time under direct instructor supervision, with immediate instructor takeover verified beforehand and full authority for any crew member to call STOP.",
+      "FAA Recreational UAS Safety Test (TRUST)",
+      "https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates"
     ],
     [
       "Indoor operations and student builds",
-      "Part 107 does not apply to flight wholly indoors. The classroom standard uses a fully enclosed, approved space, guarded microdrones, a clear perimeter, launch clearance, and direct instructor supervision. Inspect student builds with propellers removed for powered bench checks; fly only after the instructor signs off. Keep student builds in the indoor test area unless the district and pilot separately clear the aircraft and site for outdoor operation.",
+      "FAA airspace regulations do not apply to flights conducted wholly indoors. The classroom standard uses a fully enclosed, district-approved space, guarded microdrones, a clear perimeter, launch clearance, and direct instructor supervision. Student builds are inspected with propellers removed for powered bench checks and flown only after instructor signoff inside the indoor test area.",
       "FAA guidance on indoor-only operations",
       "https://www.faa.gov/faq/do-faa-rules-and-regulations-apply-commercial-uas-or-drone-operations-conducted-indoors-only"
     ],
     [
-      "When the education exception can apply",
-      "Federal law allows qualifying elementary and secondary school instruction or research to count as a recreational purpose under 49 U.S.C. §44809. Each operation still has to meet every applicable condition, including following an FAA-recognized community-based organization’s safety guidelines, passing and carrying proof of TRUST, and meeting airspace and registration rules. This is a separate operating option the district can evaluate for qualifying flights.",
+      "Community-based safety guidelines (CBO)",
+      "Under 49 U.S.C. §44809, outdoor K-12 educational flights follow the published safety guidelines of an FAA-recognized Community-Based Organization (such as the Academy of Model Aeronautics). That includes preflight airframe and battery checks, clear flight boundaries, daylight visual line of sight, yielding right-of-way to all manned aircraft, and strict separation from spectators.",
       "FAA Advisory Circular 91-57D, §§2.2.1.2.1 and 3.2.2",
       "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_91-57D.pdf"
     ],
     [
       "Registration and Remote ID",
-      "Register and mark each outdoor Part 107 aircraft, including aircraft weighing less than 250 grams, and carry proof of registration. Remote ID broadcasts identification and location information. Verify standard Remote ID or an FAA-accepted broadcast module with the correct serial number in the registration. An eligible aircraft without Remote ID may fly only inside an approved FAA-Recognized Identification Area (FRIA) under the applicable conditions, absent specific FAA authorization. A FRIA addresses Remote ID only. Registration and other operating rules still apply.",
+      "Any outdoor aircraft weighing more than 250 grams (0.55 lbs) is registered through FAA DroneZone ($5 recreational/educational registration valid for three years) and marked externally with its registration number, with proof carried on site. Sub-250g indoor microdrones flown exclusively indoors do not require FAA registration. For registered outdoor aircraft, verify Standard Remote ID broadcast (or fly inside an approved FAA-Recognized Identification Area / FRIA).",
       "FAA registration guidance",
       "https://www.faa.gov/uas/getting_started/register_drone"
     ],
@@ -38,15 +38,15 @@
     ],
     [
       "Keep the aircraft in sight and clear of people",
-      "Use unaided visual line of sight, keep the crew in effective communication and yield to other aircraft. The class uses a stricter standard than the FAA’s conditional permissions: daylight only, a bounded flight area, and no flight over people, traffic or occupied vehicles. An observer calls out intrusions or hazards and anyone in the crew can call ‘land.’ Practice camera movements inside the flight boundary with a clear route and a designated alternate landing area.",
-      "14 CFR Part 107, §§107.29–107.49 and Subpart D",
-      "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/subpart-B"
+      "Use unaided visual line of sight, keep the crew in effective communication, stay below 400 feet AGL (or lower per airspace authorization), and yield to all manned aircraft. The class applies a strict school safety standard: daylight only, a bounded flight area, and no flight over people, traffic or occupied vehicles. A spotter calls out intrusions or hazards and anyone in the crew can call STOP.",
+      "49 U.S.C. §44809 & FAA AC 91-57D",
+      "https://uscode.house.gov/us/usc/t49/s44809/"
     ],
     [
       "Respond to incidents and near misses",
-      "Stop the operation, protect people, call for help as needed, follow district emergency procedures, ground the equipment, and log the event and corrective action. Under Part 107, the pilot in command must report to the FAA within 10 calendar days for serious injury, any loss of consciousness, or non-drone property damage above $500 in repair cost or fair market value for a total loss. The district can require immediate internal reporting even when the FAA threshold is not met. Assess any separate NTSB reporting obligations as applicable.",
-      "14 CFR §107.9",
-      "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-107/subpart-A/section-107.9"
+      "Stop the operation immediately, protect people, call for help as needed, follow Seneca Valley building emergency procedures, ground the equipment, and log the event and corrective action. Report any injury or property damage through district administration immediately and review applicable FAA/NTSB reporting thresholds before resuming flight operations.",
+      "FAA Drone Safety & Reporting Guidance",
+      "https://www.faa.gov/uas"
     ],
     [
       "Aerial photography and privacy",
@@ -63,10 +63,6 @@
     [
       "FAA Recreational UAS Safety Test (TRUST)",
       "https://www.faa.gov/uas/recreational_flyers/knowledge_test_updates"
-    ],
-    [
-      "FAA Remote Pilot Certificate requirements and recurrent training",
-      "https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot"
     ],
     [
       "FAA Remote ID and compliance options",

@@ -90,12 +90,12 @@
     ],
     [
       "Camera fleet",
-      "FAA Part 107 registration",
+      "FAA Recreational / Educational Registration",
       1,
       1,
       5,
       5,
-      "Published FAA fee per outdoor camera aircraft, valid for three years. The indoor trainers and rebuilds are planned for wholly indoor practice only.",
+      "Published FAA DroneZone fee ($5, valid for three years) covering outdoor recreational/educational aircraft over 250g. Wholly indoor microdrone trainers require no FAA registration.",
       "FAA registration fees",
       "https://www.faa.gov/uas/getting_started/register_drone"
     ],
@@ -145,10 +145,10 @@
     ]
   ],
   "notes": [
-    "Pricing reviewed December 6, 2026 in USD. Manufacturer and catalog prices are public references, not binding quotes. Allowances are labeled. Totals exclude tax, shipping, staffing, insurance changes, paid software, large facility alterations and individual student Part 107 tests.",
+    "Pricing reviewed December 6, 2026 in USD. Manufacturer and catalog prices are public references, not binding quotes. Allowances are labeled. Totals exclude tax, shipping, staffing, insurance changes, paid software, and large facility alterations. Student FAA TRUST certificates are 100% free.",
     "Pilot: 24 students in six crews of four share three trainer kits. Half the crews use the indoor rotations while the others do bench, simulation or editing work. Full rollout: one trainer per crew for inspections and setup, with one active aircraft per flight area and a single shared instructional operation at any given time.",
     "The build lab is a guarded microdrone rebuild, not a scratch-built outdoor aircraft. Students trace power and control, transfer supported modules into a matching frame, swap supplier-approved parts, document the work and perform a supervised checkout. Run the test inside the approved enclosure.",
-    "For the outdoor camera aircraft, verify non-Covered-List vendor eligibility, accepted FAA Standard Remote ID declaration, and successful Remote ID broadcast on the actual controller and battery combination before flights. Save the unit's Remote ID serial and register the aircraft for Part 107 before use outdoors.",
+    "For the outdoor camera aircraft, verify non-Covered-List vendor eligibility, accepted FAA Standard Remote ID declaration, and successful Remote ID broadcast on the actual controller and battery combination before flights. Save the unit's Remote ID serial and complete FAA DroneZone registration if over 250g before use outdoors.",
     "Grant and procurement alignment: indoor trainers use Robolink CoDrone EDU (non-DJI), and the shared outdoor camera aircraft is intentionally specified as a non-DJI, NDAA-compliant Standard Remote ID platform so district, state, and federal CTE/Perkins funding stays eligible under FCC Covered List and OMB M-26-02 rules. If purchasing needs lead time on the outdoor camera quote, run indoor and editing lessons with teacher-provided sample imagery until delivery.",
     "Suggested annual consumables allowance: $150 to $350 for trainer packs, motors, props, labels and media, subject to usage. Keep a spare unit or a borrow-and-repair plan as enrollments grow."
   ],
